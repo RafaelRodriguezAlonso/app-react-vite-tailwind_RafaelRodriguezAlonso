@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Slabo13px";
+    src: url("./fonts/Slabo13px-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "InterTight";
+    src: url("./fonts/InterTight-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+}
+
+@theme { 
+--color-body-50: hsl(280, 12%, 95%);
+--color-body-100: hsl(288, 10%, 90%);
+--color-body-200: hsl(285, 12%, 80%);
+--color-body-300: hsl(286, 11%, 70%);
+--color-body-400: hsl(286, 11%, 60%);
+--color-body-500: hsl(286, 11%, 50%);
+--color-body-600: hsl(286, 11%, 40%);
+--color-body-700: hsl(286, 11%, 30%);
+--color-body-800: hsl(285, 12%, 20%);
+--color-body-900: hsl(288, 10%, 10%);
+--color-body-950: hsl(280, 12%, 5%);
+
+--color-primary-50: hsl(290, 23%, 95%);
+--color-primary-100: hsl(286, 25%, 90%);
+--color-primary-200: hsl(284, 25%, 80%);
+--color-primary-300: hsl(285, 25%, 70%);
+--color-primary-400: hsl(285, 25%, 60%);
+--color-primary-500: hsl(285, 25%, 50%);
+--color-primary-600: hsl(285, 25%, 40%);
+--color-primary-700: hsl(285, 25%, 30%);
+--color-primary-800: hsl(284, 25%, 20%);
+--color-primary-900: hsl(286, 25%, 10%);
+--color-primary-950: hsl(280, 23%, 5%);
+
+--color-secondary-50: hsl(240, 36%, 95%);
+--color-secondary-100: hsl(243, 37%, 90%);
+--color-secondary-200: hsl(240, 35%, 80%);
+--color-secondary-300: hsl(241, 36%, 70%);
+--color-secondary-400: hsl(242, 36%, 60%);
+--color-secondary-500: hsl(241, 36%, 50%);
+--color-secondary-600: hsl(242, 36%, 40%);
+--color-secondary-700: hsl(241, 36%, 30%);
+--color-secondary-800: hsl(240, 35%, 20%);
+--color-secondary-900: hsl(243, 37%, 10%);
+--color-secondary-950: hsl(240, 36%, 5%);
+
+--color-accent-50: hsl(95, 46%, 95%);
+--color-accent-100: hsl(98, 49%, 90%);
+--color-accent-200: hsl(99, 47%, 80%);
+--color-accent-300: hsl(98, 48%, 70%);
+--color-accent-400: hsl(98, 48%, 60%);
+--color-accent-500: hsl(98, 48%, 50%);
+--color-accent-600: hsl(98, 48%, 40%);
+--color-accent-700: hsl(98, 48%, 30%);
+--color-accent-800: hsl(99, 47%, 20%);
+--color-accent-900: hsl(98, 49%, 10%);
+--color-accent-950: hsl(100, 46%, 5%);
+
+--color-error-50: hsl(0, 84%, 95%);
+--color-error-100: hsl(0, 80%, 90%);
+--color-error-200: hsl(359, 82%, 80%);
+--color-error-300: hsl(359, 82%, 70%);
+--color-error-400: hsl(359, 82%, 60%);
+--color-error-500: hsl(359, 82%, 50%);
+--color-error-600: hsl(359, 82%, 40%);
+--color-error-700: hsl(359, 82%, 30%);
+--color-error-800: hsl(359, 82%, 20%);
+--color-error-900: hsl(0, 80%, 10%);
+--color-error-950: hsl(357, 84%, 5%);
+
+--color-warning-50: hsl(49, 85%, 95%);
+--color-warning-100: hsl(49, 84%, 90%);
+--color-warning-200: hsl(48, 86%, 80%);
+--color-warning-300: hsl(48, 86%, 70%);
+--color-warning-400: hsl(48, 86%, 60%);
+--color-warning-500: hsl(48, 86%, 50%);
+--color-warning-600: hsl(48, 86%, 40%);
+--color-warning-700: hsl(48, 86%, 30%);
+--color-warning-800: hsl(48, 86%, 20%);
+--color-warning-900: hsl(49, 84%, 10%);
+--color-warning-950: hsl(46, 85%, 5%);
+
+--color-success-50: hsl(117, 92%, 95%);
+--color-success-100: hsl(117, 88%, 90%);
+--color-success-200: hsl(117, 90%, 80%);
+--color-success-300: hsl(117, 90%, 70%);
+--color-success-400: hsl(117, 90%, 60%);
+--color-success-500: hsl(117, 90%, 50%);
+--color-success-600: hsl(117, 90%, 40%);
+--color-success-700: hsl(117, 90%, 30%);
+--color-success-800: hsl(117, 90%, 20%);
+--color-success-900: hsl(117, 88%, 10%);
+--color-success-950: hsl(117, 92%, 5%);
+
+--font-heading: 'Slabo13px', serif;
+--font-body: 'InterTight', sans-serif;
+
+/* BORDER RADIUS */
+
+--radius-model: 0.8rem;
+--radius-card: 0.6rem;
+
+/* ESPACIADO */
+
+--spacing-card: 1.5rem;
+
+/* SOMBREADO */
+--shadow-card: 0 10px 25px -5px rgb(15 23 42 / 0.00);
+
+/* ANIMACIÓN PERSONALIZADA PULSO MÁS VIVO QUE EL GENÉRICO */
+
+--animate-pulse-vivid: vivid-pulse 1.5s ease-in-out infinite;
+    @keyframes vivid-pulse {
+        0%, 100% {
+            opacity: 1; transform: scale(1.1); 
+        }
+        50% {
+            opacity: 1; transform: scale(1);
+        }
+    }
+}
