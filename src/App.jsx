@@ -1,7 +1,11 @@
+import MiBoton from './components/ui/MiBoton'
+
 function App() {
   return (
-    <div className="bg-warning-500 text-neutral-200 h-screen w-full">
-      <h1>Hola mundo desde React</h1>
+    <div className="App">
+      <h1 className="font-bold text-xl m-2">Mi Aplicación</h1>
+      <MiBoton variant='error' size='xl'></MiBoton>
+      <MiBoton variant='warning' size='s'></MiBoton>
     </div>
   )
 }

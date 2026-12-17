@@ -2,14 +2,14 @@
 
 @font-face {
     font-family: "Slabo13px";
-    src: url("./fonts/Slabo13px-Regular.ttf") format("truetype");
+    src: url("./assets/fonts/Slabo13px-Regular.ttf") format("truetype");
     font-style: normal;
     font-weight: 400;
 }
 
 @font-face {
     font-family: "InterTight";
-    src: url("./fonts/InterTight-Regular.ttf") format("truetype");
+    src: url("./assets/fonts/InterTight-Regular.ttf") format("truetype");
     font-style: normal;
     font-weight: 400;
 }
@@ -125,4 +125,45 @@
             opacity: 1; transform: scale(1);
         }
     }
+}
+@theme inline {
+    --radius-base: var(--radius-card);
+    --color-brand: var(--color-primary-700);
+    --color-brand-soft: var(--color-primary-50);
+    --color-brand-subtle: var(--color-primary-200);
+    --color-brand-medium: var(--color-primary-300);
+    --color-brand-strong: var(--color-primary-800);
+    --color-fg-brand-strong: var(--color-primary-900);
+    --color-danger: var(--color-error-700);
+    --color-danger-soft: var(--color-error-50);
+    --color-danger-subtle: var(--color-error-200);
+    --color-danger-medium: var(--color-error-300);
+    --color-danger-strong: var(--color-error-800);
+    --color-fg-danger-strong: var(--color-error-900);
+    --color-success: var(--color-success-700);
+    --color-success-soft: var(--color-success-50);
+    --color-success-subtle: var(--color-success-200);
+    --color-success-medium: var(--color-success-300);
+    --color-success-strong: var(--color-success-800);
+    --color-fg-success-strong: var(--color-success-900);
+    --color-warning: var(--color-warning-700);
+    --color-warning-soft: var(--color-warning-50);
+    --color-warning-subtle: var(--color-warning-200);
+    --color-warning-medium: var(--color-warning-300);
+    --color-warning-strong: var(--color-warning-800);
+    --color-fg-warning-strong: var(--color-warning-900);
+    --color-brand-softer: var(--color-primary-50);
+    --color-fg-warning: var(--color-warning-900);
+    --color-heading: var(--color-body-900);
+    --color-dark-soft: var(--color-body-700);
+    --color-dark-strong: var(--color-body-900);
+    --color-neutral-secondary-medium: var(--color-body-50);
+    --color-neutral-tertiary: var(--color-body-300);
+    --color-neutral-tertiary-medium: var(--color-body-200);
+    --color-default-medium: var(--color-body-300);
+}
+
+@layer base {
+    body { font-family: var(--font-body); }
+    h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); }
 }
